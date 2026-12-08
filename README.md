@@ -2,11 +2,13 @@
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![ACL Anthology](https://img.shields.io/badge/EMNLP%202026-Paper-blue.svg)](https://aclanthology.org/2026.emnlp-main.1386/)
 [![arXiv](https://img.shields.io/badge/arXiv-2609.12791-b31b1b.svg)](https://arxiv.org/abs/2609.12791)
 [![Poster](https://img.shields.io/badge/EMNLP%202026-Poster-orange.svg)](assets/CoG_EMNLP2026_Poster.pdf)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Dataset-yellow.svg)](https://huggingface.co/datasets/zhougengxian/CoG-Evaluation-Data)
 
-> 🎉 **News:** Our paper, *Cognition on Graph: Navigating Massive Knowledge Space via Cognitive Cycles and Bidirectional Graph-Text Synergy*, has been accepted to **EMNLP 2026**.  
+> 🎉 **News:** Our paper, *Cognition on Graph: Navigating Massive Knowledge Space via Cognitive Cycles and Bidirectional Graph-Text Synergy*, has been published in the proceedings of **EMNLP 2026**.<br>
+> 📄 **Paper:** [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1386/) | [PDF](https://aclanthology.org/2026.emnlp-main.1386.pdf)<br>
 > 📄 **Preprint:** [arXiv:2609.12791](https://arxiv.org/abs/2609.12791)  
 > 🖼️ **Poster:** [EMNLP 2026 poster (A0 PDF)](assets/CoG_EMNLP2026_Poster.pdf)<br>
 > 🤗 **Evaluation Data:** [CoG-Evaluation-Data on Hugging Face](https://huggingface.co/datasets/zhougengxian/CoG-Evaluation-Data)
@@ -158,21 +160,32 @@ CoG employs a cognitive reasoning cycle consisting of four main stages:
 
 ## 📝 Citation
 
-Our paper has been accepted to **EMNLP 2026**, and the preprint is available on [arXiv](https://arxiv.org/abs/2609.12791). If you find this work useful, please cite:
+Our paper is published in the proceedings of **EMNLP 2026** and is available on [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1386/). If you find this work useful, please cite the official proceedings version using the BibTeX entry exported by ACL Anthology:
 
 ```bibtex
-@misc{zhou2026cognitiongraphnavigatingmassive,
-      title={Cognition on Graph: Navigating Massive Knowledge Space via Cognitive Cycles and Bidirectional Graph-Text Synergy},
-      author={Gengxian Zhou and Jian Xu and Zichen Tang and Shiming Xiang and Haihong E and Cheng-Lin Liu},
-      year={2026},
-      eprint={2609.12791},
-      archivePrefix={arXiv},
-      primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2609.12791},
+@inproceedings{zhou-etal-2026-cognition,
+    title = "Cognition on Graph: Navigating Massive Knowledge Space via Cognitive Cycles and Bidirectional Graph-Text Synergy",
+    author = "Zhou, Gengxian  and
+      Xu, Jian  and
+      Tang, Zichen  and
+      Xiang, Shiming  and
+      E, Haihong  and
+      Liu, Cheng-Lin",
+    editor = "Lee, Hung-Yi  and
+      Dev, Sunipa  and
+      Li, Junyi Jessy  and
+      Elliott, Desmond",
+    booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.emnlp-main.1386/",
+    doi = "10.18653/2026.emnlp-main.1386",
+    pages = "31643--31674",
+    ISBN = "979-8-89176-459-0",
 }
 ```
-
-The citation will be updated with the official EMNLP 2026 proceedings metadata once it becomes available.
 
 ## 📄 License
 
